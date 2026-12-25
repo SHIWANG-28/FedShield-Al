@@ -1,5 +1,5 @@
 import { useState } from "react";
-const API_BASE = "http://127.0.0.1:5000";
+import { API_BASE } from "../config";
 
 export default function HealthAssistant() {
   const [question, setQuestion] = useState("");

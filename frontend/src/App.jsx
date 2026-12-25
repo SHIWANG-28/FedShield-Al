@@ -3,8 +3,8 @@ import { Activity, Database, HeartPulse, ShieldCheck, Users } from "lucide-react
 import HealthAssistant from "./components/HealthAssistant";
 import MetricCard from "./components/MetricCard";
 import MultiDiseasePredictor from "./components/MultiDiseasePredictor";
+import { API_BASE } from "./config";
 
-const API_BASE = "http://127.0.0.1:5000";
 const percent = (value) => value == null ? "—" : `${value}%`;
 
 function App() {
